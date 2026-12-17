@@ -12,6 +12,7 @@ import {
   signal,
   TemplateRef,
   ViewChild,
+  ChangeDetectionStrategy
 } from "@angular/core";
 import {OmSwapEvent, SwapyContentElement,} from "./ngx-swapy.types";
 import {Config, createSwapy, SwapEndEvent, SwapStartEvent, Swapy} from "swapy";
@@ -21,6 +22,7 @@ import {Config, createSwapy, SwapEndEvent, SwapStartEvent, Swapy} from "swapy";
   standalone: true,
   imports: [CommonModule],
   templateUrl: "./ngx-swapy.component.html",
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: "./ngx-swapy.component.scss",
 })
 export class NgxSwapyComponent implements AfterViewInit, OnDestroy {
